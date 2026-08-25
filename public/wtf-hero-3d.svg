@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">WTF network brain</title>
+  <desc id="desc">A dimensional network brain illustration for Work Through Frustration.</desc>
+  <defs>
+    <linearGradient id="depth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#77008f" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#77008f" stop-opacity="0.24"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset dy="18" result="offset"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.2"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <ellipse cx="324" cy="535" rx="190" ry="28" fill="#77008f" opacity="0.12"/>
+  <g transform="translate(16 20)" fill="none" stroke="#77008f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.14">
+    <path d="M319 126c-48-34-111-12-124 39-39-5-72 25-68 63-35 22-35 76-1 98-5 43 31 77 72 68 21 36 72 45 105 16l35 43V126Z"/>
+    <path d="M326 126c48-34 111-12 124 39 39-5 72 25 68 63 35 22 35 76 1 98 5 43-31 77-72 68-21 36-72 45-105 16l-35 43V126Z"/>
+  </g>
+  <g filter="url(#shadow)" stroke="#77008f" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M319 126c-48-34-111-12-124 39-39-5-72 25-68 63-35 22-35 76-1 98-5 43 31 77 72 68 21 36 72 45 105 16l35 43V126Z" fill="url(#depth)" stroke-width="10"/>
+    <path d="M326 126c48-34 111-12 124 39 39-5 72 25 68 63 35 22 35 76 1 98 5 43-31 77-72 68-21 36-72 45-105 16l-35 43V126Z" fill="url(#depth)" stroke-width="10"/>
+    <path d="M322 130v198l-49 51 49 39 49-39-49-51" fill="none" stroke-width="10"/>
+    <path d="m128 230 91-7 55 42 48 74-96 43-65-35-35-59Z" fill="none" stroke-width="8"/>
+    <path d="m512 230-91-7-55 42-48 74 96 43 65-35 35-59Z" fill="none" stroke-width="8"/>
+    <path d="m219 223 60-43 43 31-49 54M425 223l-60-43-43 31 49 54" fill="none" stroke-width="8"/>
+    <path d="m184 293 35 48-25 32M460 293l-35 48 25 32" fill="none" stroke-width="8"/>
+    <path d="M218 350h207M225 390l97-62 93 62M322 390l39 115" fill="none" stroke-width="8"/>
+    <path d="M286 504h72l-36 46Z" fill="#77008f" fill-opacity="0.18" stroke-width="8"/>
+  </g>
+  <g fill="#77008f">
+    <circle cx="219" cy="223" r="11"/><circle cx="279" cy="180" r="11"/><circle cx="184" cy="293" r="11"/><circle cx="219" cy="341" r="11"/><circle cx="425" cy="223" r="11"/><circle cx="365" cy="180" r="11"/><circle cx="460" cy="293" r="11"/><circle cx="425" cy="341" r="11"/><circle cx="322" cy="328" r="11"/><circle cx="322" cy="390" r="11"/>
+  </g>
+  <text x="320" y="590" text-anchor="middle" fill="#77008f" font-family="Georgia, serif" font-size="46" font-weight="700" letter-spacing="8">WTF</text>
+</svg>

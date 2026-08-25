@@ -1,0 +1,156 @@
+.footer {
+  background: #18252a;
+  border-top: 1px solid var(--border-color);
+  padding: 80px 0 40px 0;
+  color: #fffdf8;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 64px;
+}
+
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  max-width: 320px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+  margin-bottom: 16px;
+}
+
+.logoMark {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+}
+
+.tagline {
+  font-size: 14px;
+  color: #b8c5c4;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.socials {
+  display: flex;
+  gap: 16px;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid #4b5d60;
+  color: #b8c5c4;
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.socialLink:hover {
+  background: var(--primary-color);
+  color: #ffffff;
+  border-color: var(--primary-color);
+}
+
+.socialIcon {
+  width: 18px;
+  height: 18px;
+}
+
+/* Links Columns */
+.linksCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.colTitle {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+  color: var(--primary-color);
+}
+
+.linksList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.linksList a {
+  font-size: 14px;
+  color: #b8c5c4;
+  transition: color var(--transition-fast);
+}
+
+.linksList a:hover {
+  color: var(--primary-color);
+}
+
+/* Bottom Banner */
+.bottom {
+  border-top: 1px solid var(--border-color);
+  padding-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+}
+
+.copyright {
+  font-size: 13px;
+  color: #b8c5c4;
+  font-weight: 500;
+}
+
+.disclaimer {
+  font-size: 12px;
+  color: #8ea1a2;
+  line-height: 1.5;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 60px 0 30px 0;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 48px;
+  }
+
+  .brandCol {
+    max-width: 100%;
+  }
+
+  .colTitle {
+    margin-bottom: 16px;
+  }
+  
+  .bottom {
+    padding-top: 24px;
+  }
+}
