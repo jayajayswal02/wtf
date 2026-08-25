@@ -12,7 +12,7 @@ export default function Hero() {
             Mental Wellness for Education
           </div>
           <h1 className={styles.title}>
-            Transform <span className="text-gradient">Frustration</span> Into Student Focus
+            Break the <span className="text-gradient">Frustration</span> Build the Focus.
           </h1>
           <p className={styles.subtitle}>
             WTF (Work Through Frustration) is a premium, secure mental health platform connecting institutions, students, and licensed therapists. We help students process academic and life challenges into growth.
